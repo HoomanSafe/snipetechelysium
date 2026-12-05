@@ -89,9 +89,7 @@ export const FooterBar: React.FC<FooterBarProps> = ({
             <span>Telegram</span>
           </a>
 
-          <button type="button" className="x-foot" onClick={onOpenConfig}>
-            Edit Links &amp; CA
-          </button>
+        
         </div>
       </div>
     </footer>
