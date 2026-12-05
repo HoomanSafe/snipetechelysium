@@ -92,7 +92,7 @@ export const DEFAULT_SOCIALS: SiteSocialConfig = {
   xHandle: 'snipetech_',
   telegramUrl: 'https://t.me/',
   telegramHandle: 'snipetech_',
-  montraMarketLaunchUrl: 'https://montramarkets.xyz/',
+  montraMarketLaunchUrl: 'https://montramarkets.xyz/token/0x316545e966e2d9171128a371212353daf0293fea',
 };
 
 export const SNIPETECH_LOGO_URL = '/src/assets/images/snipetech_logo.png';
