@@ -1,0 +1,6 @@
+{
+  "name": "SnipeTech — Elysium On-Chain Execution & Liquidity Terminal",
+  "description": "High-speed EVM sniper terminal, Uniswap v4 liquidity router, and HYPE revenue-share staking dashboard built for Elysium Chain and MontraMarkets (SNIPETECH/HYPE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
