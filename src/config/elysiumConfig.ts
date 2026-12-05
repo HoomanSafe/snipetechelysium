@@ -76,22 +76,22 @@ export interface SiteSocialConfig {
 }
 
 export const INITIAL_DEPLOYMENT_ADDRESSES: ProtocolContractsConfig = {
-  snipetechToken: '0x742d35Cc6634C0532925a3b844Bc454e4438f44e',
-  sniperRouter: '0x3fC91A3afd70395Cd496C647d5a6CC9D4B2b7FAD',
-  stakingVault: '0x881D40237659C251811CEC9c364ef91dC08D300C',
-  montraPoolManager: '0x1F98431c8aD98523631AE4a59f267346ea31F984',
-  whypeAddress: '0x5555555555555555555555555555555555555555',
-  poolId: '0x9a4f8c1e2d3b4a59687766554433221100ffeeddccbbaa998877665544332211',
+  snipetechToken: 'TBD',
+  sniperRouter: 'TBD',
+  stakingVault: 'TBD',
+  montraPoolManager: 'TBD',
+  whypeAddress: 'TBD',
+  poolId: 'TBD',
 };
 
 /**
  * Replace your X and Telegram links here (or update live in the Config tab of the Wallet modal).
  */
 export const DEFAULT_SOCIALS: SiteSocialConfig = {
-  xUrl: 'https://x.com/snipetech_elysium',
-  xHandle: 'snipetech_elysium',
-  telegramUrl: 'https://t.me/snipetech_elysium',
-  telegramHandle: 'snipetech_elysium',
+  xUrl: 'https://x.com/',
+  xHandle: 'snipetech_',
+  telegramUrl: 'https://t.me/',
+  telegramHandle: 'snipetech_',
   montraMarketLaunchUrl: 'https://montramarkets.xyz/',
 };
 
