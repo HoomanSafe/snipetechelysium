@@ -76,7 +76,7 @@ export interface SiteSocialConfig {
 }
 
 export const INITIAL_DEPLOYMENT_ADDRESSES: ProtocolContractsConfig = {
-  snipetechToken: 'TBD',
+  snipetechToken: '0x316545e966e2d9171128a371212353daf0293fea',
   sniperRouter: 'TBD',
   stakingVault: 'TBD',
   montraPoolManager: 'TBD',
