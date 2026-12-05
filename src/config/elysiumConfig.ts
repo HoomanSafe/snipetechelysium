@@ -88,7 +88,7 @@ export const INITIAL_DEPLOYMENT_ADDRESSES: ProtocolContractsConfig = {
  * Replace your X and Telegram links here (or update live in the Config tab of the Wallet modal).
  */
 export const DEFAULT_SOCIALS: SiteSocialConfig = {
-  xUrl: 'https://x.com/',
+  xUrl: 'https://x.com/snipetech_',
   xHandle: 'snipetech_',
   telegramUrl: 'https://t.me/',
   telegramHandle: 'snipetech_',
